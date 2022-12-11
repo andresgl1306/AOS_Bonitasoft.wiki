@@ -148,4 +148,4 @@ Agrega un contrato en el paso *Validar solicitud* utilizando el asistente con el
 
    ![formulario autogenerado](images/ex02/ex2_08.png)
 
-[Siguiente ejercicio: crear formularios](03-forms.md)
+[Siguiente ejercicio: crear formularios](03-Crear-formularios.md)
