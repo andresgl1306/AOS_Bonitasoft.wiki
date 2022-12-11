@@ -1,5 +1,5 @@
 ---
-title: Ejercicio 4 - Definición de los actores
+Ejercicio 4 - Definición de los actores
 ---
 
 ## Objetivo
