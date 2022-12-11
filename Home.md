@@ -1,5 +1,5 @@
 ---
-title: Introducción
+Introducción
 ---
 
 El objetivo de los ejercicios es lograr producir un proceso básico de solicitud de vacaciones.
