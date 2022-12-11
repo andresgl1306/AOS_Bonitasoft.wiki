@@ -1,5 +1,5 @@
 ---
-title: Ejercicio 2 - Agregar datos y especificar contratos
+Ejercicio 2 - Agregar datos y especificar contratos
 ---
 
 ## Objetivo
