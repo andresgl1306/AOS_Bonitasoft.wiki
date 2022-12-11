@@ -1,5 +1,5 @@
 ---
-title: Ejercicio 1 - Modelado de procesos BPMN
+Ejercicio 1 - Modelado de procesos BPMN
 ---
 
 ## Objetivo
