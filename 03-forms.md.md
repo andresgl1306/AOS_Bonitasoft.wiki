@@ -1,5 +1,5 @@
 ---
-title: Ejercicio 3 - Crear formularios
+Ejercicio 3 - Crear formularios
 ---
 
 ## Objetivo
